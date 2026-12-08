@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Грядка</div>
+        <nav>
+            <a href="#">Каталог</a>
+            <a href="#">О нас</a>
+            <a href="#">Рецепты</a>
+            <a href="#">Контакты</a>
+            <span class="basket">🛒</span>
+        </nav>
+    </header>
+
+    <div class="intro">
+        <h1>Свежее с ферм прямо к столу</h1>
+        <p>Выберите товар, нажмите плюс и выберите вариант. Итог в корзине обновится сам.</p>
+    </div>
+
+    <main>
+        <section>
+            <div class="grid">
+                <h2>Фрукты</h2>
+                <div class="card_1">
+                  <div class="icon">
+                    <img src="img/apple.svg" alt="">
+                    
+                  </div class="card_text" >
+                    <p class="group">Фрукты</p>
+                    <p class="name">Яблоки</p>
+                    <p class="step">2 шага выбора</p>
+
+                     <div class="row">
+                    <span class="price">от 129 ₽/кг</span>
+                    <button class="btn btn_plus">-</button>
+                </div>
+                </div>
+               
+                <div class="card_apple">
+                    <p class="name">Яблоки</p>
+                    <p class="step">Сорт</p>
+
+                 <button class="btn_type" data-sort="Гала">Гала</button>
+                 <button class="btn_type" data-sort="Голден">Голден</button>
+                 <button class="btn_type" data-sort="Антоновка">Антоновка</button>
+            
+                  <p class="step">Страна</p>
+                  <button class="btn_country" data-country="Беларусь">Беларусь, 149 ₽/кг</button>
+                  <button class="btn_country" data-country="Польша">Польша, 169 ₽/кг</button>
+                  <button class="btn_country" data-country="Россия">Россия, 129 ₽/кг</button>
+
+                    <div class="desc desc_1">
+                       <p class="name"><span id="pick-sort">Гала</span> <span id="pick-country">Беларусь</span> <span class="price" id="pick-price">149 ₽/кг</span></p>
+                        <button class="btn_add_gala btn_add">В корзину</button>
+                    </div>
+                      <div class="desc desc_2">
+                       <p class="name"><span id="pick-sort">Голден</span> <span id="pick-country">Польша</span> <span class="price" id="pick-price">169 ₽/кг</span></p>
+                        <button class="btn_add_golden btn_add">В корзину</button>
+                    </div>
+                      <div class="desc desc_3">
+                       <p class="name"><span id="pick-sort">Антоновка</span> <span id="pick-country">Россия</span> <span class="price" id="pick-price">129 ₽/кг</span></p>
+                        <button class="btn_add_anton btn_add">В корзину</button>
+                    </div>
+                </div>
+                </div> 
+            </div>
+</section>
+
+     <div class="grid">
+                <h2>Овощи</h2>
+
+                <div class="item">
+                <div class="card_1">
+                  <div class="icon">
+                    <img src="img/tomato.svg" alt="">
+                  </div class="card_text" >
+                    <p class="group">Овощи</p>
+                    <p class="name">Помидоры</p>
+                    <p class="step">2 шага выбора</p>
+
+                     <div class="row">
+                    <span class="price">от 199 ₽/кг</span>
+                    <button class="btn btn_tomato">-</button>
+                </div>
+                </div>
+
+               <!-- <div class="card_1">
+                  <div class="icon">
+                    <img src="img/cucumber.svg" alt="">
+                  </div class="card_text" >
+                    <p class="group">Овощи</p>
+                    <p class="name">Огурцы</p>
+                    <p class="step">2 шага выбора</p>
+
+                     <div class="row">
+                    <span class="price">от 199 ₽/кг</span>
+                    <button class="btn">-</button>
+                </div>--> 
+                </div>
+            
+               
+                <div class="card_tomato">
+                    <p class="name">Помидоры</p>
+                    <p class="step">Сорт</p>
+
+                 <button class="btn_type" data-sort="Черии">Черри</button>
+                 <button class="btn_type" data-sort="Голден">Сливовидный</button>
+                 <button class="btn_type" data-sort="Антоновка">Розовый</button>
+            
+                  <p class="step">Страна</p>
+                  <button class="btn_country" data-country="Турция">Турция, 259 ₽/кг</button>
+                  <button class="btn_country" data-country="Россия">Россия, 199 ₽/кг</button>
+                  <button class="btn_country" data-country="Азербайджан">Азербайджан, 249 ₽/кг</button>
+
+                    <div class="desc desc_tomato_1">
+                       <p class="name"><span id="pick-sort">Черри</span>, <span id="pick-country">Турция</span> <span class="price" id="pick-price">259 ₽/кг</span></p>
+                        <button class="btn_add_cherry btn_add">В корзину</button>
+                    </div>
+                     <div class="desc desc_tomato_2">
+                        <p class="name">Сливовидный, Россия <span class="price">199 ₽/кг</span></p>
+                        <button class="btn_add_sliva btn_add">В корзину</button>
+                    </div>
+                     <div class="desc desc_tomato_3">
+                        <p class="name">Розовый, Азербайджан <span class="price">249 ₽/кг</span></p>
+                        <button class="btn_add_rose btn_add">В корзину</button>
+                    </div>
+                 </div></div>
+
+              <!--<div class="card_cucumber">
+                    <p class="name">Огурцы</p>
+                    <p class="step">Сорт</p>
+
+                 <button class="btn_type" data-sort="Грунтовые">Грунтовые</button>
+                 <button class="btn_type" data-sort="Тепличные">Тепличные</button>
+            
+                  <p class="step">Страна</p>
+                  <button class="btn_country" data-country="Беларусь">Беларусь, 199 ₽/кг</button>
+                  <button class="btn_country" data-country="Россия">Россия, 159 ₽/кг</button>
+                 
+
+                    <div class="desc desc_1">
+                       <p class="name"><span id="pick-sort">Грунтовые</span>, <span id="pick-country"></span> Беларусь<span class="price" id="pick-price"> 119 ₽/кг</span></p>
+                        <button class="btn_add">В корзину</button>
+                    </div>
+
+                    <div class="desc desc_2">
+                       <p class="name"><span id="pick-sort">Тепличные</span>, <span id="pick-country"></span>Россия<span class="price" id="pick-price"> 159 ₽/кг</span></p>
+                        <button class="btn_add">В корзину</button>
+                    </div
+                </div>>--> 
+                </div>  
+             </div>
+            </div>   
+           </div>
+
+             <div class="grid">
+                <h2>Выпечка</h2>
+                <div class="card_1">
+                  <div class="icon">
+                    <img src="img/bread.svg" alt="">
+                    
+                  </div class="card_text">
+                    <p class="group">Выпечка</p>
+                    <p class="name">Хлеб</p>
+                    <p class="step">2 шага выбора</p>
+
+                     <div class="row">
+                    <span class="price">от 45 ₽/кг</span>
+                    <button class="btn btn_bread">-</button>
+                </div></div>
+
+              <div class="card_bread">
+                    <p class="name">Хлеб</p>
+                    <p class="step">Вид</p>
+
+                 <button class="btn_type" data-sort="Батон">Батон</button>
+                 <button class="btn_type" data-sort="Буханка">Буханка</button>
+       
+            
+                  <p class="step">Цвет</p>
+                  <button class="btn_country" data-country="Белый">Белый, 45 ₽/кг</button>
+                  <button class="btn_country" data-country="Чёрный">Чёрный, 89 ₽/кг</button>
+            
+
+                    <div class="desc desc_bread_1">
+                       <p class="name"><span id="pick-sort">Батон</span>, <span id="pick-country">Белый</span> <span class="price" id="pick-price">45 ₽/кг</span></p>
+                        <button class="btn_add_baton btn_add">В корзину</button>
+                    </div>
+
+                   <div class="desc desc_bread_2">
+                       <p class="name"><span id="pick-sort">Буханка</span>, <span id="pick-country">Чёрный</span> <span class="price" id="pick-price">89 ₽/кг</span></p>
+                        <button class="btn_add_buhanka btn_add">В корзину</button>
+                    </div>
+               
+
+                </div>
+
+               <!-- <div class="card_2">
+                    <p class="name">Хлеб</p>
+                    <p class="step">Вид</p>
+
+                 <button class="btn_type" data-sort="Батон">Батон</button>
+                 <button class="btn_type" data-sort="Буханка">Буханка</button>
+       
+            
+                  <p class="step">Цвет</p>
+                  <button class="btn_country" data-country="Белый">Белый, 45 ₽/кг</button>
+                  <button class="btn_country" data-country="Чёрный">Чёрный, 89 ₽/кг</button>
+            
+                 </div>-->     
+        </section>
+       
+        <section>
+            <div class="basket">
+                <div class="basket_sort"></div>
+                <div class="basket_country"></div>
+                <div class="basket_price"></div>
+
+               
+            </div> 
+
+            
+            <div class="basket_total"></div>
+
+        </section>
+
+
+    </main>
+    <script src="product.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
