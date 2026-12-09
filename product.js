@@ -1,22 +1,36 @@
-   const apple = {
+   /*const apple = {
     "Гала":      { country: "Беларусь", price: 149 },
     "Голден":    { country: "Польша",   price: 169 },
     "Антоновка": { country: "Россия",   price: 129 }
-};
+};*/
 
 
-/*const apple = [
-        { sort: "Гала",      country: "Беларусь", price: 149 },
-        { sort: "Голден",    country: "Польша",   price: 169 },
-        { sort: "Антоновка", country: "Россия",   price: 129 }
+const apple = [
+        { name: "Яблоки", sort: "Гала",      country: "Беларусь", price: 149 },
+        { ame: "Яблоки", sort: "Голден",    country: "Польша",   price: 169 },
+        { name: "Яблоки", sort: "Антоновка", country: "Россия",   price: 129 }
 ];
 
-  console.log(apple[0].sort, apple[0].country, apple[0].price);
-  console.log(apple[1].sort, apple[1].country, apple[1].price);
-  console.log(apple[2].sort, apple[2].country, apple[2].price); */
 
+
+const tomato = [
+        {  name: "Томаты", sort: "Черри",          country: "Турция",        price: 259 },
+        { name: "Томаты", sort: "Сливовидный",    country: "Россия",        price: 199 },
+        {  name: "Томаты",sort: "Розовый",        country: "Азербайджан",   price: 249 }
+]
+
+
+const bread = [
+        { name: "Хлеб", sort: "Батон",      color: "Белый",    price: 45 },
+        { name: "Хлеб", sort: "Буханка",    color: "Чёрный",   price: 89 },
+        
+]
 
 /*
+console.log(apple[0].sort, apple[0].country, apple[0].price);
+  console.log(apple[1].sort, apple[1].country, apple[1].price);
+  console.log(apple[2].sort, apple[2].country, apple[2].price); 
+
 const basket = [];
 
 
