@@ -45,6 +45,8 @@ sorts.forEach(function (sort) {
 });
 
 
+
+
 /*
 
 const btnAdd1 = document.querySelector ('.btn_add_gala')
@@ -121,13 +123,72 @@ document.querySelector('.btn_add_anton').onclick = function (){
 const basketSort = document.querySelector('.basket_sort');
 const basketCountry = document.querySelector('.basket_country');
 const basketPrice = document.querySelector('.basket_price');
+const basketName = document.querySelector('.basket_name');
+
 
 const basketAddGala = document.querySelector('.btn_add_gala');
 const basketAddGolden = document.querySelector('.btn_add_golden');
 const basketAddAnton = document.querySelector('.btn_add_anton');
+const basketAddCherry = document.querySelector('.btn_add_cherry')
+const basketAddSliva = document.querySelector('.btn_add_sliva')
+const basketAddRose = document.querySelector('.btn_add_rose')
+const basketAddBaton = document.querySelector('.btn_add_baton')
+const basketAddBuhanka = document.querySelector('.btn_add_buhanka')
+
+
 
 const basketTotal = document.querySelector ('.basket_total');
 
+
+const basket = []
+function addTotal (){
+  let total = 0;
+for (const product of basket) {
+  total = total + product.price;
+}
+
+basketTotal.textContent = total;
+
+}
+function addBasket (list, number) {
+  const product = list[number];
+  basket.push(product);
+
+const p = document.createElement('p');
+   p.textContent = product.price;
+
+   basketPrice.append(p);
+
+   
+const pSort = document.createElement('p');
+   pSort.textContent = product.sort;
+
+   basketSort.append(pSort);
+
+
+const pCountry = document.createElement('p');
+   pCountry.textContent = product.country || product.color;
+
+   basketCountry.append(pCountry);
+
+
+   const pName = document.createElement('p');
+   pName.textContent = product.name;
+
+   basketName.append(pName);
+
+
+addTotal ();}
+ basketAddGala.onclick = function () {addBasket(apple, 0)};
+ basketAddGolden.onclick = function () {addBasket(apple, 1)};
+ basketAddAnton.onclick = function () {addBasket(apple, 2)};
+ basketAddCherry.onclick = function () {addBasket(tomato, 0)};
+ basketAddSliva.onclick = function () {addBasket(tomato, 1)};
+ basketAddRose.onclick = function () {addBasket(tomato, 2)};
+ basketAddBaton.onclick = function () {addBasket(bread, 0)};
+ basketAddBuhanka.onclick = function () {addBasket(bread, 1)};
+ 
+/*
 let total = 0;
 
 basketAddGala.onclick = function (){
@@ -138,4 +199,4 @@ basketAddGala.onclick = function (){
     p.textContent = 149;
     basketPrice.append(p);
 
-};
+};*/
