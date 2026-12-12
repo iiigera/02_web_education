@@ -187,7 +187,25 @@ addTotal ();}
  basketAddRose.onclick = function () {addBasket(tomato, 2)};
  basketAddBaton.onclick = function () {addBasket(bread, 0)};
  basketAddBuhanka.onclick = function () {addBasket(bread, 1)};
- 
+
+
+const btnDelete = document.querySelector (".btn_delete")
+
+btnDelete.onclick = function () {
+  if (basket.length === 0) return;
+
+  basket.pop();
+
+
+  basketPrice.lastElementChild.remove();
+  basketSort.lastElementChild.remove();
+  basketCountry.lastElementChild.remove();
+  basketName.lastElementChild.remove();
+
+  addTotal ();
+
+};
+
 /*
 let total = 0;
 
