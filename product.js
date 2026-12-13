@@ -26,6 +26,10 @@ const bread = [
         
 ]
 
+const milk = [
+        {food: "Молоко",  type: "Жирность 2.5%", money: 79, remove:"Стереть"},
+        {food: "Молоко",  type: "Жирность 3.2%", money: 89,  remove:"Стереть"},]
+
 /*
 console.log(apple[0].sort, apple[0].country, apple[0].price);
   console.log(apple[1].sort, apple[1].country, apple[1].price);
