@@ -205,6 +205,31 @@ btnDelete.onclick = function () {
   addTotal ();
 
 };
+const btnMilk = document.querySelector(".btn_add_milk");
+const box = document.querySelector(".box");
+
+let number = 0;
+btnMilk.onclick = function (){
+
+         if (number >= milk.length) return;
+
+      const bigBox = milk[number];
+      const pMilk = document.createElement ("p");
+      pMilk.textContent = bigBox.food + " " + bigBox.type + " " + bigBox.money + " ";
+
+      const btnRemove = document.createElement("button");
+      btnRemove.textContent = bigBox.remove;
+
+      btnRemove.onclick = function () {
+        const element = milk.indexOf(bigBox);
+        milk.splice(element, 1);
+        number--;
+        pMilk.remove();
+      };
+      pMilk.append(btnRemove);
+      box.append(pMilk);
+      number++;
+};
 
 /*
 let total = 0;
