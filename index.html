@@ -17,7 +17,7 @@
             <a href="#">О нас</a>
             <a href="#">Рецепты</a>
             <a href="#">Контакты</a>
-            <span class="basket">🛒</span>
+            <span class="basket_nav">🛒</span>
         </nav>
     </header>
 
@@ -72,9 +72,9 @@
                     </div>
                 </div>
                 </div> 
-            </div>
 </section>
 
+      <section>
      <div class="grid">
                 <h2>Овощи</h2>
 
@@ -112,9 +112,9 @@
                     <p class="name">Помидоры</p>
                     <p class="step">Сорт</p>
 
-                 <button class="btn_type" data-sort="Черии">Черри</button>
-                 <button class="btn_type" data-sort="Голден">Сливовидный</button>
-                 <button class="btn_type" data-sort="Антоновка">Розовый</button>
+                 <button class="btn_type btn_type_tomato" data-sort="Черии">Черри</button>
+                 <button class="btn_type btn_type_tomato" data-sort="Голден">Сливовидный</button>
+                 <button class="btn_type btn_type_tomato" data-sort="Антоновка">Розовый</button>
             
                   <p class="step">Страна</p>
                   <button class="btn_country" data-country="Турция">Турция, 259 ₽/кг</button>
@@ -157,11 +157,8 @@
                         <button class="btn_add">В корзину</button>
                     </div
                 </div>>--> 
-                </div>  
-             </div>
-            </div>   
-           </div>
-
+         </section>
+            <section>
              <div class="grid">
                 <h2>Выпечка</h2>
                 <div class="card_1">
@@ -203,6 +200,7 @@
                
 
                 </div>
+                </div>
 
                <!-- <div class="card_2">
                     <p class="name">Хлеб</p>
@@ -216,28 +214,74 @@
                   <button class="btn_country" data-country="Белый">Белый, 45 ₽/кг</button>
                   <button class="btn_country" data-country="Чёрный">Чёрный, 89 ₽/кг</button>
             
-                 </div>-->     
+              
+                </div>-->   
+                
         </section>
+        <section>
+            <div class="grid">
+                <h2>Молочные продукты</h2>
+                <div class="card_1">
+                  <div class="icon">
+                    <img src="img/milk.svg" alt="">
+                    
+                  </div class="card_text">
+                    <p class="group">Молочные продукты</p>
+                    <p class="name">Молоко</p>
+                    <p class="step">2 шага выбора</p>
+
+                     <div class="row">
+                    <span class="price">от 69 ₽/шт</span>
+                    <button class="btn btn_bread">-</button>
+                </div></div>
+
+              <div class="card_milk">
+                    <p class="name">Молоко</p>
+                    <p class="step">Вид</p>
+
+                 <button class="btn_type" data-sort="Батон">Жирность 2.5 %</button>
+                 <button class="btn_type" data-sort="Буханка">Жирность 3.2 %</button>
        
-         <section class="basket_card">  
+            
+                  <p class="step">Цена</p>
+                  <button class="btn_country" data-country="Белый">69 ₽/шт</button>
+                  <button class="btn_country" data-country="Чёрный">89 ₽/шт</button>
+            
+
+                    <div class="desc desc_bread_1">
+                       <p class="name"><span id="pick-sort">Молоко</span>, <span id="pick-country">Жирность 2.5 %</span> <span class="price" id="pick-price">79 ₽/шт</span></p>
+                        <button class="btn_add_milk-one btn_add">В корзину</button>
+                    </div>
+
+                   <div class="desc desc_bread_2">
+                       <p class="name"><span id="pick-sort">Молоко</span>, <span id="pick-country">Жирность 3.2 %</span> <span class="price" id="pick-price">89 ₽/шт</span></p>
+                        <button class="btn_add_milk btn_add">В корзину</button>
+                    </div>
+                </div>
+
+        </section>
+        
+       
+        <section class="basket_card">  
             <h3>Корзина</h3>
             
             <div class="basket">
-                <div class="basket_name"></span></div>
+                <div class="basket_name"></div>
                 <div class="basket_sort"></div>
                 <div class="basket_country"></div>
                 <div class="basket_price"></div>
+                <div class="basket_remove"></div>
            
             <div class="btn_text">
             <div class="basket_title">Итого: <span class="basket_total">0</span></div>
             <button class="basket_btn_add">Оформить заказ</button>
-            <button class="btn_delete">Удалить товар</button>
+           <!-- <button class="btn_delete">Удалить товар</button>-->
              </div>
+            </div>
         </section>
-                 
-   <section>
-          <div class="box">0</div>
-        </section>
+
+      
+
 
     </main>
     <script src="product.js"></script>
