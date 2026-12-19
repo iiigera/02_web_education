@@ -5,30 +5,68 @@
 };*/
 
 
+
+
 const apple = [
-        { name: "Яблоки", sort: "Гала",      country: "Беларусь", price: 149 },
-        { ame: "Яблоки", sort: "Голден",    country: "Польша",   price: 169 },
-        { name: "Яблоки", sort: "Антоновка", country: "Россия",   price: 129 }
+        { name: "🍎", sort: "Гала",      country: "Беларусь", price: 149, remove:"🗑️" },
+        { name: "🍎", sort: "Голден",    country: "Польша",   price: 169, remove:"🗑️" },
+        { name: "🍎", sort: "Антоновка", country: "Россия",   price: 129, remove:"🗑️" },
 ];
 
 
 
 const tomato = [
-        {  name: "Томаты", sort: "Черри",          country: "Турция",        price: 259 },
-        { name: "Томаты", sort: "Сливовидный",    country: "Россия",        price: 199 },
-        {  name: "Томаты",sort: "Розовый",        country: "Азербайджан",   price: 249 }
+        {  name: "🍅", sort: "Черри",          country: "Турция",        price: 259, remove:"🗑️"},
+        { name: "🍅", sort: "Сливовидный",    country: "Россия",        price: 199,  remove:"🗑️" },
+        {  name: "🍅",sort: "Розовый",        country: "Азербайджан",   price: 249,  remove:"🗑️" },
 ]
 
 
 const bread = [
-        { name: "Хлеб", sort: "Батон",      color: "Белый",    price: 45 },
-        { name: "Хлеб", sort: "Буханка",    color: "Чёрный",   price: 89 },
+        { name: "🥖", sort: "Батон",      country: "Белый",    price: 45, remove:"🗑️" },
+        { name: "🍞", sort: "Буханка",    country: "Чёрный",   price: 89, remove:"🗑️"},
         
 ]
 
 const milk = [
-        {food: "Молоко",  type: "Жирность 2.5%", money: 79, remove:"Стереть"},
-        {food: "Молоко",  type: "Жирность 3.2%", money: 89,  remove:"Стереть"},]
+        {name: "🥛",  sort: "Молоко", country: "2.5%", price: 79, remove:"🗑️"},
+        {name: "🥛",  sort: "Молоко", country: "3.2%", price: 89,  remove:"🗑️"},]
+
+/*
+let box = [ {count: 100, ru:"рубли", remove:"стереть"},
+            {count: 200, ru:"рубли", remove:"стереть"}
+            ];
+
+
+const btnBox = document.querySelector (".btn_box");
+const textBox = document.querySelector (".text");
+
+let index = 0;
+
+   btnBox.onclick = function () {
+  if (index >= box.length) return;
+
+  const item = box[index];
+
+  const p = document.createElement("p");
+  p.textContent = item.count + " " + item.ru + " ";
+
+  const btnRemove = document.createElement("button");
+  btnRemove.textContent = item.remove;
+
+  btnRemove.onclick = function () {
+    const pos = box.indexOf(item);
+    box.splice(pos, 1);
+    index--;
+    p.remove();
+  };
+
+  p.append(btnRemove);
+  textBox.append(p);
+  index++;
+};
+*/
+   
 
 /*
 console.log(apple[0].sort, apple[0].country, apple[0].price);
